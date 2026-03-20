@@ -1,0 +1,20 @@
+# 基金预估工具依赖包
+
+# 核心依赖
+akshare>=1.12.0          # 金融数据获取
+pandas>=2.0.0           # 数据处理和分析
+requests>=2.31.0        # HTTP请求库
+numpy>=1.24.0           # 数值计算
+
+# Python标准库（通常已内置）
+# tkinter               # GUI框架（Python标准库）
+# threading             # 多线程（Python标准库）
+# json                  # JSON处理（Python标准库）
+# datetime              # 日期时间（Python标准库）
+# time                  # 时间模块（Python标准库）
+# concurrent.futures    # 并发执行（Python标准库）
+
+# 开发依赖（可选）
+# black                 # 代码格式化
+# pylint                # 代码检查
+# pytest                # 单元测试
